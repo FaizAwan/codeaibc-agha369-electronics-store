@@ -1,2 +1,5 @@
-# codeaibc-agha369-electronics-store
-electronics-store by Muhammad Masna
+# electronics-store
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/electronics-store/
